@@ -34,7 +34,6 @@ const publicAssets = [
   "assets/favicon/favicon-16x16.png",
   "assets/favicon/favicon-32x32.png",
   "assets/favicon/favicon.ico",
-  "assets/uploads/exec_1792006230005_Crucifixion_Boxwood_jpg.webp",
   "assets/visuals/homepage/homepage_hero_poster.webp",
   "assets/visuals/platform/platform_hero_poster.webp",
   "assets/visuals/why/era_evolution_stage.webp",
