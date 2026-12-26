@@ -16,6 +16,7 @@ const publicFiles = [
   "resources.html",
   "about.html",
   "careers.html",
+  "technology-security.html",
   "terms-of-service.html",
   "privacy-policy.html",
   "app.js",
@@ -23,7 +24,6 @@ const publicFiles = [
   "site.webmanifest",
 ];
 const publicAssets = [
-  "assets/HV_Glyph_Dark.png",
   "assets/HV_Glyph_Light.webp",
   "assets/HV_Logomark_Horizontal_Dark.svg",
   "assets/HV_Logomark_Horizontal_Light.svg",
@@ -34,19 +34,9 @@ const publicAssets = [
   "assets/favicon/favicon-16x16.png",
   "assets/favicon/favicon-32x32.png",
   "assets/favicon/favicon.ico",
-  "assets/uploads/exec_1792077036365_Aim-hold-commit.webp",
-  "assets/uploads/exec_1792176283528_Surfaceware_point_gif.webp",
-  "assets/visuals/homepage/gesture_01_point.webp",
-  "assets/visuals/homepage/gesture_02_hover.webp",
-  "assets/visuals/homepage/gesture_03_select.webp",
-  "assets/visuals/homepage/healthcare_problem_solution.webp",
+  "assets/uploads/exec_1792006230005_Crucifixion_Boxwood_jpg.webp",
   "assets/visuals/homepage/homepage_hero_poster.webp",
-  "assets/visuals/homepage/museum_problem_solution.webp",
-  "assets/visuals/homepage/physical_ai_matrix.webp",
-  "assets/visuals/platform/central_layer3_dashboard.webp",
-  "assets/visuals/platform/hoveros_layer2_morph.webp",
   "assets/visuals/platform/platform_hero_poster.webp",
-  "assets/visuals/platform/surfaceware_layer1_macro.webp",
   "assets/visuals/why/era_evolution_stage.webp",
 ];
 const restrictedLinkTargets = [

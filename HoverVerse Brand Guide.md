@@ -19,24 +19,20 @@ Hard constraints carried through the whole system:
 - **Brand name:** HoverVerse (camel-case "V"; never "Hoververse" or "HOVERVERSE" in body copy).
 - **Disclaimer (small, low-emphasis in footer):** "Not affiliated with Hoyoverse."
 
-### Product hierarchy (three layers)
-| Layer | Name | Role |
-|-------|------|------|
-| 01 | **SurfaceWare™** | Computer Vision Engine — the UI layer that differentiates Hover OS from GUI-based operating systems |
-| 02 | **Hover OS** | Lightweight edge operating system — runs across standard hardware, ARM and x86 alike |
-| 03 | **SurfaceWare Central** | Zero-trust enterprise fleet-management portal |
-
-### Solution lines
-- **Living Heritage™** — museums & public venues (modules: Engage · Guide · Extend)
-- **Hover SR™** — Sentient Retail (analytics + touchless interactive commerce)
-- **Hover Health™** — clinical touchless workstations
-- **Biosafety & Cleanrooms** — sterile controlled environments (no ™ / sub-brand yet)
-- **Burn Recovery & Physical Therapy** — rehabilitation (no ™ / sub-brand yet)
+### Commercial positioning
+- **The HoverVerse Platform** is one integrated enterprise platform comprising **SurfaceWare™**, **Hover OS** and **SurfaceWare Central**, packaged with the necessary hardware through a **Device-as-a-Service (DaaS)** offering.
+- **SurfaceWare™** is the touchless interaction experience within the platform.
+- **Hover OS** is the underlying software and application platform.
+- **SurfaceWare Central** is the centralized management and operations component.
+- **Living Heritage Engage** is the available application product for museums and cultural institutions.
+- **Hover Health**, biosafety and cleanrooms, building directories, wayfinding, rehabilitation and other environments are application opportunities or use cases unless current commercial availability is explicitly confirmed.
+- **Guide**, **Extend**, and other unconfirmed Living Heritage concepts must not be presented as available products.
+- **Hover SR / Sentient Retail** is legacy vocabulary only; it is not part of active product positioning or navigation.
 
 ### Trademark usage
-- ™ on first/prominent use of: SurfaceWare™, Living Heritage™, Hover SR™, Hover Health™.
-- "Hover OS" and "SurfaceWare Central" carry **no** ™ mark.
-- Footer trademark line: "SurfaceWare™, Hover OS, Living Heritage™, Hover SR™ and Hover Health™ are trademarks of HoverVerse."
+- Use the trademark symbol only with **SurfaceWare™**.
+- **Hover OS**, **SurfaceWare Central**, **Living Heritage Engage**, **Living Heritage**, **Hover Health**, and legacy names carry no ™ symbol.
+- Do not add trademark-ownership or registration claims to site copy without Legal confirmation.
 
 ### Logo & name-mark assets (in `assets/`)
 | File | Use |
@@ -63,8 +59,8 @@ Core brand is just three colors — **green `#12A06A`**, **ink `#10151B`**,
 ### Accent — spatial interaction green
 | Token | Value | Use |
 |-------|-------|-----|
-| `--green` | `#12A06A` | Primary accent, buttons, links, eyebrows |
-| `--green-deep` | `color-mix(in oklab, var(--green) 80%, #000)` ≈ `#0E8055` | Hover/pressed, text on tint |
+| `--green` | `#12A06A` | Primary accent, decorative marks, check icons, eyebrows |
+| `--green-deep` | `color-mix(in oklab, var(--green) 80%, #000)` ≈ `#0E8055` | High-contrast text, primary button fill, hover/pressed, text on tint |
 | `--green-bright` | `color-mix(in oklab, var(--green) 72%, #fff)` ≈ `#5BC499` | Accent on dark bands |
 | `--green-soft` | `color-mix(in oklab, var(--green) 14%, #fff)` ≈ `#E4F4EE` | Tint fills, soft chips |
 | `--green-line` | `color-mix(in oklab, var(--green) 32%, #fff)` ≈ `#B9E1D2` | Tint borders |
@@ -83,7 +79,7 @@ Core brand is just three colors — **green `#12A06A`**, **ink `#10151B`**,
 | `--slate` | `#232C36` | Strong secondary text |
 | `--slate-2` | `#3A4654` | Nav links, table labels |
 | `--muted` | `#5B6776` | Body / muted text |
-| `--faint` | `#8A97A6` | Captions, eyebrow-mono, meta |
+| `--faint` | `#66717E` | Secondary captions and meta text on light surfaces; use `--on-dark-mut` on dark surfaces |
 | `--line` | `#E1E7ED` | Standard borders |
 | `--line-2` | `#D2DAE2` | Stronger borders |
 
@@ -145,15 +141,18 @@ Headings are heavy (720–760) and tightly tracked — the "Big" in Big/Fast/Eas
 | Buttons | min-height **58px** (`.btn`), **64px** (`.btn--lg`); pill radius |
 
 Motion: reveal-on-scroll (opacity + 24px translateY, `--ease`), hover lifts of
-2–6px. All disabled under `prefers-reduced-motion`. No strobing/flashing.
+2–6px. Animations and transitions are disabled under `prefers-reduced-motion`.
+No strobing/flashing.
 
 ---
 
 ## 5. Core components
 
-- **Buttons:** `.btn` + `.btn--primary` (green fill, white text), `.btn--outline`
+- **Buttons:** `.btn` + `.btn--primary` (deep-green fill, white text), `.btn--outline`
   (white bg / line border, green on hover), `.btn--lg`. Pill-shaped, arrow `.arr`
   slides on hover.
+- The deep-green primary fill and keyboard focus rings are chosen for text and
+  indicator contrast; do not use the lighter accent green for small white button text.
 - **Bands:** default paper; `.band-paper2` (alt gray); `.band-dark` (dark, inverts
   text tokens). Alternate light/dark for rhythm — **max 1–2 dark bands per page.**
 - **Cards:** `.suite` (image + blurb, used for solution cards), `.hygiene-card`
@@ -162,6 +161,7 @@ Motion: reveal-on-scroll (opacity + 24px translateY, `--ease`), hover lifts of
 - **Eyebrow:** mono uppercase green kicker with a short leading rule.
 - **Icons:** inline SVG, 1.6–1.8 stroke, `currentColor`. No emoji.
 - **Section header:** `.sec-head` (+`.center`) = eyebrow → h2 → lead.
+- **Navigation:** Platform (overview, components and DaaS), Products (Living Heritage Engage), Applications, Technology & Security, About HoverVerse, and Resources. Keep platform components together and avoid presenting them as separately purchased products.
 
 ---
 
@@ -197,11 +197,14 @@ This is authoritative and supersedes the pitch deck's "aim, hover, commit, sweep
 - One-line de-anchor: "Users aim, hold and commit in open air; SurfaceWare converts
   those spatial intents into standard interface events."
 
-### Product / IP lexicon (from the investor deck)
+### Historical / internal product and IP vocabulary
+
+The following technical terms are historical or internal vocabulary, not evidence that a capability is currently available, validated, deployed, patented, or commercially offered. Do not publish them as current product claims without Engineering and Legal review.
+
 - **SurfaceWare Analysis Pipeline** — patented deep-tech core (SSV, Kalman, Homography).
 - **Refractor** — auto-translates flat 2D app layouts into 3D gesture-optimized formats, no rebuild.
 - **Hybrid VLA** — deterministic hand tracking (~90 FPS) + heavier VLA scene/object model (<10 FPS).
-- **Hover SR / Sentient Retail** — physical surfaces become the interface + analytics.
+- **Hover SR / Sentient Retail** — legacy retail positioning; not an active offer.
 - **Clinical Gesture Companion** — ambient voice scribe paired with gesture confirmation.
 - **WOW** — Workstation on Wheels (healthcare beachhead surface).
 - Hardware: **RealSense depth camera** (never "Intel RealSense" — now independent; never "optical array").
@@ -234,8 +237,11 @@ Controlled environments 20% · Public spaces 10%.
 
 ```
 index.html          Homepage
-solutions.html      Solutions (Living Heritage, Hover SR, Hover Health,
-                    Biosafety & Cleanrooms, Burn Recovery & Rehab)
+platform.html       Integrated platform, DaaS and available product
+solutions.html      Application areas and development opportunities
+living-heritage.html Living Heritage Engage and clearly labeled concepts
+hover-sr.html       Legacy page; excluded from current navigation and positioning
+technology-security.html Enterprise technical evaluation
 styles.css          All tokens + component styles
 app.js              Interactions (hero video, reveals, nav, Divi overlay)
 tweaks-app.jsx      Tweaks panel contents

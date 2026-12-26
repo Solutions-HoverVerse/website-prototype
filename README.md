@@ -23,8 +23,9 @@ or modify hosting, production routing or third-party service configuration.
   product/platform roles and existing technical material.
 - `technology-security.html` — architecture, deployment, integration, privacy,
   security, operations and technical-evaluation topics.
-- `about.html`, `why-hoververse.html`, `leadership.html` — company, differentiation
-  and leadership material.
+- `about.html`, `why-hoververse.html` — company story and differentiation.
+- `docs/leadership-reference.html.txt` — retained leadership, governance and
+  advisor page content for internal reference; not a production HTML route.
 - `resources.html` — research and white papers.
 - `careers.html`, `privacy-policy.html`, `terms-of-service.html` — existing
   careers and legal pages.
@@ -46,8 +47,9 @@ It also explains how to add approved demonstration videos, posters and captions.
 The existing marketing pages use Microsoft Clarity. The new
 `technology-security.html` page does not load an external analytics script.
 No new font service, framework or dependency is introduced.
-The separate `wix-assets/wix-home-embed.html` remains unchanged; synchronize it
-only through a separately approved workflow.
+The separate `wix-assets/wix-home-embed.html` remains otherwise unchanged; its
+Leadership links were removed with the public page as requested. Synchronize
+other Wix embed changes only through a separately approved workflow.
 
 ## Editorial review
 

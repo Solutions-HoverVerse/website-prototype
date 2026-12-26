@@ -907,7 +907,7 @@ html, body {
               <div class="nav-dropdown">
                 <a href="/solutions">All Solutions</a>
                 <a href="/hover-health">Hover Health &middot; Healthcare</a>
-                <a href="/hover-health#rehab">Burn Recovery &amp; Rehab</a>
+                <a href="/hover-health#burn-recovery">Burn Recovery &amp; Physical Therapy</a>
                 <a href="/biosafety">Biosafety &amp; Cleanrooms</a>
                 <a href="/living-heritage">Living Heritage &middot; Museums &amp; Culture</a>
                 <a href="/hover-sr">Hover SR &middot; Retail</a>
@@ -930,7 +930,6 @@ html, body {
               </span>
               <div class="nav-dropdown">
                 <a href="/about">Company overview</a>
-                <a href="/leadership">Leadership</a>
                 <a href="/careers">Careers</a>
                 <a href="/investors">Investors</a>
               </div>
@@ -1408,7 +1407,7 @@ html, body {
               <h5>Solutions</h5>
               <ul>
                 <li><a href="/hover-health">Hover Health · Healthcare</a></li>
-                <li><a href="/hover-health#rehab">Burn Recovery &amp; Rehab</a></li>
+                <li><a href="/hover-health#burn-recovery">Burn Recovery &amp; Physical Therapy</a></li>
                 <li><a href="/biosafety">Biosafety &amp; Cleanrooms</a></li>
                 <li><a href="/living-heritage">Living Heritage</a></li>
                 <li><a href="/hover-sr">Hover SR · Retail</a></li>
@@ -1430,7 +1429,6 @@ html, body {
               <h5>Company</h5>
               <ul>
                 <li><a href="/about">About</a></li>
-                <li><a href="/leadership">Leadership</a></li>
                 <li><a href="/careers">Careers</a></li>
                 <li><a href="/investors">Investors</a></li>
                 <li><a href="mailto:solutions@hoververse.ai">Contact</a></li>
@@ -1896,7 +1894,7 @@ html, body {
     const knownPages = new Set([
       '', 'platform', 'solutions', 'why-hoververse', 'resources', 'about',
       'hover-health', 'biosafety', 'living-heritage', 'hover-sr',
-      'leadership', 'careers', 'investors', 'terms-of-service', 'privacy-policy'
+      'careers', 'investors', 'terms-of-service', 'privacy-policy'
     ]);
     const pathParts = currentPath.split('/').filter(Boolean);
     const sitePrefix = (pathParts.length > 0 && !knownPages.has(pathParts[0])) ? '/' + pathParts[0] : '';

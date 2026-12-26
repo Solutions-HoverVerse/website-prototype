@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>SurfaceWare™, Hover OS &amp; SurfaceWare Central | HoverVerse</title>
-<meta name="description" content="Explore SurfaceWare™ as the touchless interaction product, Hover OS as the underlying software platform, and SurfaceWare Central." />
+<title>HoverVerse Products | Platform &amp; Living Heritage Engage</title>
+<meta name="description" content="Explore the HoverVerse Platform, available for purchase or as a Device-as-a-Service subscription, and Living Heritage Engage, HoverVerse's first product for museums and cultural institutions." />
 <link rel="canonical" href="https://hoververse.ai/platform.html" />
 <link rel="preconnect" href="https://www.clarity.ms" />
 <link rel="dns-prefetch" href="https://www.clarity.ms" />
@@ -16,43 +16,25 @@
 <meta name="theme-color" content="#12A06A" />
 <link rel="stylesheet" href="styles.css" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Hoververse" />
-<meta property="og:title" content="SurfaceWare™, Hover OS &amp; SurfaceWare Central | HoverVerse" />
-<meta property="og:description" content="Explore the SurfaceWare™ interaction product, Hover OS platform and SurfaceWare Central." />
+<meta property="og:site_name" content="HoverVerse" />
+<meta property="og:title" content="HoverVerse Products | Platform &amp; Living Heritage Engage" />
+<meta property="og:description" content="Explore the HoverVerse Platform, available for purchase or as a Device-as-a-Service subscription, and Living Heritage Engage, HoverVerse's first product for museums and cultural institutions." />
 <meta property="og:url" content="https://hoververse.ai/platform.html" />
 <meta property="og:image" content="https://hoververse.ai/assets/HV_Glyph_Dark.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="SurfaceWare™, Hover OS &amp; SurfaceWare Central | HoverVerse" />
-<meta name="twitter:description" content="Explore the SurfaceWare™ interaction product, Hover OS platform and SurfaceWare Central." />
+<meta name="twitter:title" content="HoverVerse Products | Platform &amp; Living Heritage Engage" />
+<meta name="twitter:description" content="Explore the HoverVerse Platform, available for purchase or as a Device-as-a-Service subscription, and Living Heritage Engage, HoverVerse's first product for museums and cultural institutions." />
 <meta name="twitter:image" content="https://hoververse.ai/assets/HV_Glyph_Dark.png" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://hoververse.ai/platform.html#surfaceware",
-      "name": "SurfaceWare",
-      "url": "https://hoververse.ai/platform.html#surfaceware",
-      "description": "SurfaceWare is HoverVerse's touchless interaction product. Review its current capabilities and deployment requirements with HoverVerse.",
-      "applicationCategory": "Computer vision / gesture-recognition software",
-      "operatingSystem": "Hover OS",
-      "brand": { "@id": "https://hoververse.ai/#organization" },
-      "manufacturer": { "@id": "https://hoververse.ai/#organization" },
-      "isPartOf": { "@id": "https://hoververse.ai/#website" }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://hoververse.ai/platform.html#hoveros",
-      "name": "Hover OS",
-      "url": "https://hoververse.ai/platform.html#hoveros",
-      "description": "Hover OS is the software platform underlying SurfaceWare experiences. Discuss application development and integration requirements with HoverVerse.",
-      "applicationCategory": "Operating system",
-      "brand": { "@id": "https://hoververse.ai/#organization" },
-      "manufacturer": { "@id": "https://hoververse.ai/#organization" },
-      "isPartOf": { "@id": "https://hoververse.ai/#website" }
-    }
-  ]
+  "@type": "Product",
+  "@id": "https://hoververse.ai/platform.html#integrated-platform",
+  "name": "HoverVerse Integrated Platform",
+  "url": "https://hoververse.ai/platform.html",
+  "description": "An integrated touchless platform available for purchase or as a Device-as-a-Service subscription, bringing together SurfaceWare™, Hover OS, SurfaceWare Central and deployment hardware.",
+  "brand": { "@id": "https://hoververse.ai/#organization" },
+  "isPartOf": { "@id": "https://hoververse.ai/#website" }
 }
 </script>
 <!-- Microsoft Clarity -->
@@ -70,61 +52,60 @@
      HEADER — Divi: Global Header (Theme Builder)
      ============================================================ -->
 <header class="site-header">
-  <nav class="nav">
-    <a class="brand" href="index.html" aria-label="Hoververse home">
-      <img class="logo" src="assets/HV_Logomark_Horizontal_Dark.svg" alt="Hoververse"  loading="lazy" decoding="async" />
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="HoverVerse home">
+      <img class="logo" src="assets/HV_Logomark_Horizontal_Dark.svg" alt="HoverVerse" loading="lazy" decoding="async" />
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="primary-navigation">
       <div class="nav-item has-dropdown">
         <span class="nav-drop-trigger">
           <a href="platform.html">Products</a>
-          <button class="nav-drop-toggle" type="button" aria-label="Toggle Products menu">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-toggle" type="button" aria-label="Toggle Products menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-products"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         </span>
-        <div class="nav-dropdown">
+        <div class="nav-dropdown" id="menu-products">
+          <a href="platform.html">Platform Overview</a>
           <a href="platform.html#surfaceware">SurfaceWare<sup class="tm">&trade;</sup></a>
           <a href="platform.html#hoveros">Hover OS</a>
           <a href="platform.html#portal">SurfaceWare Central</a>
+          <a href="platform.html#deployment-model">Device-as-a-Service</a>
+          <a href="living-heritage.html">Living Heritage Engage</a>
         </div>
       </div>
       <div class="nav-item has-dropdown">
         <span class="nav-drop-trigger">
           <a href="solutions.html">Applications</a>
-          <button class="nav-drop-toggle" type="button" aria-label="Toggle Applications menu">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-toggle" type="button" aria-label="Toggle Applications menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-applications"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         </span>
-        <div class="nav-dropdown">
+        <div class="nav-dropdown" id="menu-applications">
+          <a href="living-heritage.html">Living Heritage</a>
           <a href="hover-health.html">Hover Health</a>
           <a href="biosafety.html">Biosafety &amp; Cleanrooms</a>
-          <a href="living-heritage.html">Living Heritage</a>
-          <a href="solutions.html#application-demos">Building directories &amp; wayfinding</a>
+          <a href="solutions.html">Building Directories &amp; Wayfinding</a>
         </div>
       </div>
       <a href="technology-security.html">Technology &amp; Security</a>
       <div class="nav-item has-dropdown">
         <span class="nav-drop-trigger">
           <a href="about.html">About HoverVerse</a>
-          <button class="nav-drop-toggle" type="button" aria-label="Toggle About HoverVerse menu">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-toggle" type="button" aria-label="Toggle About HoverVerse menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-about"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         </span>
-        <div class="nav-dropdown">
-          <a href="about.html">Company overview</a>
+        <div class="nav-dropdown" id="menu-about">
+          <a href="about.html">Company Overview</a>
           <a href="why-hoververse.html">Why HoverVerse</a>
-          <a href="leadership.html">Leadership</a>
+
           <a href="careers.html">Careers</a>
         </div>
       </div>
       <a href="resources.html">Resources</a>
+      <div class="nav-mobile-actions">
+        <a href="https://portal.hoververse.ai/login" class="btn btn--outline">Client login</a>
+        <a href="index.html#demo" class="btn btn--primary">Request a demonstration</a>
+      </div>
     </div>
     <div class="nav-cta">
       <a href="https://portal.hoververse.ai/login" class="btn btn--outline">Client login</a>
       <a href="index.html#demo" class="btn btn--primary">Request a demonstration</a>
-      <button class="nav-toggle" aria-label="Open menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
   </nav>
 </header>
@@ -137,17 +118,23 @@
 <section class="section page-hero">
   <div class="wrap">
     <div class="sec-head reveal" style="max-width:1160px">
-      <span class="crumb">Hoververse / Platform</span>
+      <span class="crumb">HoverVerse / Products</span>
       
 <div class="split-media-grid ratio-50-50 align-center">
   <div class="split-text-col">
-    <h1 class="h-1">SurfaceWare™ and Hover OS.</h1>
-      <p class="lead">SurfaceWare™ is the touchless interaction product. Hover OS is the underlying software platform for experiences and application development. SurfaceWare Central is presented as a separate platform operations component.</p>
+    <p class="eyebrow">Enterprise product · purchase or Device-as-a-Service</p>
+    <h1 class="h-1">An integrated touchless platform, ready to purchase or subscribe to.</h1>
+    <p class="lead">HoverVerse enables people to interact with computing in shared physical spaces through natural, touchless gestures.</p>
+    <p class="hero-support">The HoverVerse Platform brings interaction technology, software, hardware and centralized management together as one product. Choose a purchase or a Device-as-a-Service subscription for straightforward enterprise-scale deployment and management. It is designed to coexist with your existing architecture.</p>
+    <div class="hero-actions">
+      <a href="#integrated-platform" class="btn btn--primary btn--lg">Explore the platform <span class="arr">→</span></a>
+      <a href="#living-heritage-engage" class="btn btn--outline btn--lg">See it in action</a>
+    </div>
   </div>
   <div class="split-media-col">
     <div class="media-card-shell" style="aspect-ratio:16 / 9;">
-      <span class="media-badge-tag">Platform Concept · Touchless Built Environment</span>
-      <img src="assets/visuals/platform/platform_hero_poster.webp" alt="Cinematic visual of touchless gesture interface blooming on a dark slate stone architectural wall at dusk" width="1376" height="768" style="width:100%;height:100%;object-fit:cover;display:block;" loading="eager" decoding="async" />
+      <span class="media-badge-tag">One integrated platform</span>
+      <img src="assets/visuals/platform/platform_hero_poster.webp" alt="Concept visual of a touchless gesture interface on an architectural wall" width="1376" height="768" style="width:100%;height:100%;object-fit:cover;display:block;" loading="eager" decoding="async" />
     </div>
   </div>
 </div>
@@ -158,224 +145,153 @@
 <!-- ============================================================
      PRODUCT STACK — Divi: Section › Row › 3 Blurb modules
      ============================================================ -->
-<section class="section">
+<section class="section band-paper2" id="integrated-platform">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">The Hoververse platform</p>
-      <h2 class="h-2">Three clean layers, from algorithm to enterprise fleet management.</h2>
+      <p class="eyebrow">One integrated platform</p>
+      <h2 class="h-2">Three components. One foundation.</h2>
+      <p class="lead">SurfaceWare™, Hover OS and SurfaceWare Central work together with the hardware needed for a touchless experience. These are coordinated components of one product—not separate products customers must assemble.</p>
     </div>
     <div class="stack-grid">
-      <article class="layer reveal">
+      <article class="layer reveal" id="surfaceware">
         <span class="badge">
           <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 30 L24 20 L42 30 L24 40 Z"/><path d="M6 30 V24 L24 14 L42 24 V30"/><circle cx="24" cy="20" r="3" fill="currentColor" stroke="none"/></svg>
         </span>
         <div>
-          <span class="tier">Layer 01 · Computer Vision Engine</span>
+          <span class="tier">Touchless interaction experience</span>
           <h3>SurfaceWare<span class="tm">™</span></h3>
-          <p>SurfaceWare™ is the touchless interaction product. Review current sensing and interaction capabilities with HoverVerse; performance, supported hardware and deployment requirements should be confirmed for each evaluation.</p>
+          <p>Turns natural gestures into a way to interact with digital content in shared physical spaces.</p>
         </div>
-        <span class="meta">Touchless interaction<br>product overview</span>
+        <span class="meta">The experience</span>
       </article>
-      <article class="layer reveal d1">
+      <article class="layer reveal d1" id="hoveros">
         <span class="badge">
           <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="11" width="34" height="26" rx="3"/><path d="M7 19 H41 M14 28 h10"/><circle cx="33" cy="28" r="2" fill="currentColor" stroke="none"/></svg>
         </span>
         <div>
-          <span class="tier">Layer 02 · Software platform</span>
+          <span class="tier">Operating system and application platform</span>
           <h3>Hover OS</h3>
-          <p>Hover OS is the underlying software platform for SurfaceWare experiences. Discuss application development, supported content and integration requirements with the platform team.</p>
+          <p>Provides the underlying operating system and application platform for touchless experiences.</p>
         </div>
-        <span class="meta">Application platform<br>development topics</span>
+        <span class="meta">The platform</span>
       </article>
-      <article class="layer reveal d2">
+      <article class="layer reveal d2" id="portal">
         <span class="badge">
           <svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 6 L40 14 V30 L24 42 L8 30 V14 Z"/><path d="M24 6 V42 M8 14 L24 22 L40 14"/></svg>
         </span>
         <div>
-          <span class="tier">Layer 03 · Platform operations</span>
+          <span class="tier">Centralized device management and operations</span>
           <h3>SurfaceWare Central</h3>
-          <p>SurfaceWare Central is presented as a platform operations component. Discuss its current capabilities, availability, access controls and support expectations with HoverVerse.</p>
+          <p>Provides the centralized management and operations role within the integrated platform.</p>
         </div>
-        <span class="meta">Operations component<br>evaluation topics</span>
+        <span class="meta">The operations</span>
       </article>
     </div>
+    <p class="lead reveal" style="margin-top:30px">HoverVerse provides the technology foundation so customers and partners can focus on the applications and business outcomes they want to create.</p>
   </div>
 </section>
 
 <!-- ============================================================
-     SURFACEWARE PIPELINE — Divi: Section (Dark) › Row (2col)
+     DEVICE-AS-A-SERVICE
      ============================================================ -->
-<section class="section band-dark" id="surfaceware">
+<section class="section band-dark" id="deployment-model">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">SurfaceWare™ · customer product</p>
-      <h2 class="h-2">A touchless interaction experience for shared spaces.</h2>
-      <p class="lead">Explore whether SurfaceWare™ fits a specific application and environment. Product capabilities, integrations and deployment requirements should be confirmed for each evaluation.</p>
+      <p class="eyebrow">Device-as-a-Service</p>
+      <h2 class="h-2">Enterprise technology without the integration burden.</h2>
+      <p class="lead">The HoverVerse Platform is a product available through a direct purchase or a Device-as-a-Service (DaaS) subscription. Both options bring the integrated platform and necessary hardware together, making enterprise-scale acquisition, deployment and management straightforward. The platform is designed to coexist with your existing architecture; deployment requirements are assessed for each environment.</p>
     </div>
     <div class="benefit-grid reveal">
-      <div class="benefit"><span class="bt">1 · Problems addressed</span><p>Explore alternatives to touch-dependent interaction in selected shared-space workflows.</p></div>
-      <div class="benefit"><span class="bt">2 · Touchless experience</span><p>The described interaction model uses open-air gestures to engage with digital content.</p></div>
-      <div class="benefit"><span class="bt">3 · Customer benefits</span><p>Evaluate whether a touchless experience can support your audience, environment and workflow needs.</p></div>
-      <div class="benefit"><span class="bt">4 · Product capabilities</span><p>Discuss gesture input, interaction behavior and supported applications with the product team.</p></div>
-      <div class="benefit"><span class="bt">5 · Product components</span><p>SurfaceWare™ works in relation to Hover OS and SurfaceWare Central; see each component below.</p></div>
-      <div class="benefit"><span class="bt">6 · Deployment considerations</span><p>Confirm site conditions, systems, responsibilities and requirements before planning a deployment.</p></div>
-      <div class="benefit"><span class="bt">7 · Demonstration and product inquiries</span><p>Request a demonstration or discuss product fit through the existing HoverVerse contact path.</p></div>
+      <div class="benefit"><span class="bt">Integrated hardware and software</span><p>The platform components and required hardware are brought together as one offering.</p></div>
+      <div class="benefit"><span class="bt">Purchase or subscribe</span><p>Choose a direct purchase or a Device-as-a-Service subscription, with deployment requirements discussed for each environment.</p></div>
+      <div class="benefit"><span class="bt">Centralized management</span><p>SurfaceWare Central provides the management and operations component.</p></div>
+      <div class="benefit"><span class="bt">Consistent operating approach</span><p>A shared platform foundation designed for use across installations.</p></div>
+      <div class="benefit"><span class="bt">Room for more applications</span><p>A foundation for developing additional experiences as customer needs evolve.</p></div>
+      <div class="benefit"><span class="bt">Less integration complexity</span><p>Customers and partners can focus on the application instead of assembling the technology stack.</p></div>
     </div>
-    <div class="cta-actions reveal" style="margin-top:30px">
-      <a href="mailto:solutions@hoververse.ai?subject=SurfaceWare%20demonstration%20or%20product%20inquiry" class="btn btn--primary">Discuss a demonstration or product inquiry</a>
-      <a href="technology-security.html" class="btn btn--outline">Review technical evaluation topics</a>
-    </div>
-    <div class="pipe-grid">
-      <div class="pipe-stage reveal">
-        <div class="media-card-shell" style="aspect-ratio:16 / 9; margin-bottom: 16px;">
-          <span class="media-badge-tag">Layer 01 · 5mm Precision Macro</span>
-          <img src="assets/visuals/platform/surfaceware_layer1_macro.webp" alt="Macro close-up of human fingertip hovering 5mm above honed granite with emerald tracking telemetry" width="1376" height="768" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async" />
-        </div>
-        <div class="tech-expander">
-          <button class="tech-expander-btn" type="button" aria-expanded="false">
-            <span class="expander-label">⚙️ See How SurfaceWare Works · 5-Stage Local Vision Pipeline</span>
-            <span class="expander-icon">▾</span>
-          </button>
-          <div class="tech-expander-drawer">
-            <div class="tech-expander-inner">
-              <div style="border-radius:12px;overflow:hidden;margin-bottom:12px;border:1px solid rgba(255,255,255,0.08);">
-                <img src="assets/uploads/exec_1792176283528_Surfaceware_point_gif.webp" alt="Edge-processed depth map pipeline demonstration" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block;" loading="lazy" decoding="async" />
-              </div>
-              <p style="font-size:12px;color:#94A3B8;margin:0 0 8px 0;line-height:1.4;">Illustrative overview of the described interaction pipeline. Performance, sensor, processing and data-handling details require Engineering verification for the product version and deployment being evaluated.</p>
-            </div>
-          </div>
-        </div>
-        <span class="tag">Edge-processed depth map · zero cloud</span>
-      </div>
-      <div>
-        <p class="eyebrow">SurfaceWare™ · the SUI's input logic</p>
-        <h2 class="h-2">The interaction layer in a SurfaceWare experience.</h2>
-        <p class="lead">SurfaceWare™ is described as sensing open-air intent and translating it into interaction events for digital content. Hover OS provides the underlying software platform. Specific performance, privacy, hardware and environmental characteristics must be confirmed during technical evaluation.</p>
-        <div class="pipe-list">
-          <div class="pipe-item reveal">
-            <div class="h"><span class="ab">SSV</span><h4>Spatiotemporal Signal Validation</h4></div>
-            <p>Spatiotemporal signal validation is identified as one stage in the existing technical description. Implementation and performance details require Engineering review.</p>
-          </div>
-          <div class="pipe-item reveal d1">
-            <div class="h"><span class="ab">KAL</span><h4>Predictive Kalman Filtering</h4></div>
-            <p>Trajectory filtering is identified as one stage in the existing technical description. Supported conditions and performance should be confirmed for the deployment.</p>
-          </div>
-          <div class="pipe-item reveal d2">
-            <div class="h"><span class="ab">HMG</span><h4>Homography Matrix Estimation</h4></div>
-            <p>Surface mapping is identified as one stage in the existing technical description. Supported geometries and calibration requirements should be confirmed.</p>
-          </div>
-          <div class="pipe-item reveal d3">
-            <div class="h"><span class="ab">DATA</span><h4>Data handling review</h4></div>
-            <p>Discuss processing, storage, retention and transmission behavior for the product version and deployment under evaluation.</p>
-          </div>
-        </div>
-      </div>
+    <p class="lead reveal" style="max-width:none;margin:30px 0 0"><strong>Choose the application. Deploy the experience. Manage it as part of your enterprise.</strong></p>
+    <div class="cta-actions reveal" style="margin-top:24px">
+      <a href="technology-security.html" class="btn btn--outline">Review technology and deployment topics</a>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     HOVER OS — Divi: Section › Row (2col) › Text + Blurbs
+     AVAILABLE TODAY — LIVING HERITAGE ENGAGE
      ============================================================ -->
-<section class="section" id="hoveros">
-  <div class="wrap">
-    <div class="pipe-grid">
-      <div>
-        <p class="eyebrow">Hover OS · the platform's runtime layer</p>
-        <h2 class="h-2">The headless OS for touchless experiences — <span class="green-text">built on tools you already know.</span></h2>
-        <p class="lead">Hover OS is the underlying software platform for SurfaceWare experiences. It supports discussion of application development and integration opportunities; supported content, interfaces and deployment requirements should be confirmed for each evaluation.</p>
-        <div class="learn-nothing reveal">
-          <span class="ln-label">Developer and partner engagement</span>
-          <p>Bring an application, integration question or partnership idea to the HoverVerse team to discuss current capabilities and requirements.</p>
-        </div>
-        <div class="pipe-list" style="--c:1">
-          <div class="canon-step reveal" style="border-right:0;border-radius:14px;background:var(--green-soft);border:1px solid var(--green-line);margin-bottom:14px">
-            <h4 style="margin-top:0">Application development</h4>
-            <p>Discuss target content, development workflow and supported application behavior with the platform team.</p>
-          </div>
-          <div class="canon-step reveal d1" style="border-right:0;border-radius:14px;background:var(--paper-2);border:1px solid var(--line);margin-bottom:14px">
-            <h4 style="margin-top:0">Integration opportunities</h4>
-            <p>Identify systems and interface requirements to assess with HoverVerse; do not assume an integration is available until confirmed.</p>
-          </div>
-          <div class="canon-step reveal d2" style="border-right:0;border-radius:14px;background:var(--paper-2);border:1px solid var(--line);margin-bottom:14px">
-            <h4 style="margin-top:0">Deployment considerations</h4>
-            <p>Review the site, application, existing systems and operating requirements before planning an evaluation.</p>
-          </div>
-          <div class="canon-step reveal d2" style="border-right:0;border-radius:14px;background:var(--paper-2);border:1px solid var(--line)">
-            <h4 style="margin-top:0">Developer and partner engagement</h4>
-            <p>Discuss development opportunities and the technical questions that need resolution for your use case.</p>
-          </div>
-        </div>
-      </div>
-      <div class="reveal">
-        <div class="media-card-shell" style="aspect-ratio:16 / 9; margin-bottom: 18px;">
-          <span class="media-badge-tag">Layer 02 · Browser-to-Wall Morph Runtime</span>
-          <img src="assets/visuals/platform/hoveros_layer2_morph.webp" alt="Enterprise web app morphing from glass browser into life-size touchless wall projection in a hospital lobby" width="1376" height="768" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async" />
-        </div>
-        <div class="tech-expander" style="margin-top:0; margin-bottom:20px;">
-          <button class="tech-expander-btn" type="button" aria-expanded="false">
-            <span class="expander-label">⚙️ See Hover OS Edge Stack Architecture & Calibration</span>
-            <span class="expander-icon">▾</span>
-          </button>
-          <div class="tech-expander-drawer">
-            <div class="tech-expander-inner">
-              <div style="border-radius:12px;overflow:hidden;margin-bottom:12px;border:1px solid rgba(255,255,255,0.08);">
-                <img src="assets/uploads/exec_1792077036365_Aim-hold-commit.webp" alt="Aim, Hold, Commit Gesture Interaction Model" style="width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;" loading="lazy" decoding="async" />
-              </div>
-              <p style="font-size:12px;color:#94A3B8;margin:0;line-height:1.4;">Illustrative platform concept. Supported rendering behavior, event mapping and calibration requirements should be confirmed during technical evaluation.</p>
-            </div>
-          </div>
-        </div>
-        <div class="suite reveal" style="padding:26px">
-          <span class="kicker">Application development</span>
-          <h3>Discuss your content and integration needs.</h3>
-          <p>Specific development interfaces, supported integrations and deployment behavior are confirmed through a technical evaluation.</p>
-          <a class="more" href="technology-security.html">Technical evaluation topics <span class="arr">→</span></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     PROVISIONING — Divi: Section (Dark) › Row › 5 Blurb modules
-     ============================================================ -->
-<section class="section band-dark" id="portal">
+<section class="section band-paper2" id="living-heritage-engage">
   <div class="wrap">
     <div class="sec-head reveal">
-      <p class="eyebrow">SurfaceWare Central</p>
-      <h2 class="h-2">A named component for platform operations.</h2>
-      <p class="lead">SurfaceWare Central is presented as an operations component associated with managing deployed experiences. Discuss current availability, functions, access controls and support expectations with HoverVerse during an evaluation.</p>
+      <p class="eyebrow">Available Today</p>
+      <h2 class="h-2">Living Heritage Engage</h2>
+      <p class="lead"><strong>HoverVerse's first product for museums and cultural institutions—bringing digital collections to life beside the artwork.</strong></p>
     </div>
-    <div class="dash-intro reveal">
-      <p class="eyebrow">SurfaceWare Central · fleet dashboard</p>
-      <h3 class="h-3">Review operations topics with the product team.</h3>
+    <div class="split-media-grid ratio-50-50 align-center">
+      <div class="split-text-col reveal">
+        <p>Living Heritage Engage fills a gap in visitor experience: museums and cultural institutions have digitized collections, conservation imagery, curatorial research and interpretation, but these assets can remain disconnected from the gallery visit. Engage brings them to life in the physical gallery, alongside the artwork.</p>
+        <p>Visitors explore this digital content through natural gestures—without touching a screen or using a personal device.</p>
+        <div class="bench">
+          <span>Curatorial stories and historical context</span>
+          <span>Explore artwork details</span>
+          <span>Conservation imagery and hidden layers</span>
+          <span>Multilingual interpretation where configured</span>
+          <span>Touchless navigation</span>
+          <span>Digital engagement alongside the original artwork</span>
+        </div>
+        <div class="hero-actions" style="margin-top:28px">
+          <a href="living-heritage.html" class="btn btn--primary">Explore Living Heritage Engage <span class="arr">→</span></a>
+          <a href="mailto:solutions@hoververse.ai?subject=Living%20Heritage%20Engage%20demonstration" class="btn btn--outline">Request a Demonstration</a>
+        </div>
+      </div>
+      <div class="split-media-col reveal">
+        <div class="media-card-shell">
+          <span class="media-badge-tag">Living Heritage Engage · collection detail</span>
+          <img src="assets/uploads/exec_1792006230005_Crucifixion_Boxwood_jpg.webp" alt="Intricately carved boxwood altarpiece from a museum collection" width="680" height="1020" loading="lazy" decoding="async" />
+        </div>
+      </div>
     </div>
-    <div class="media-card-shell reveal" style="aspect-ratio:16 / 9; max-width: 980px; margin: 28px auto 40px auto;">
-      <span class="media-badge-tag">Layer 03 · Global Fleet Management Portal</span>
-      <img src="assets/visuals/platform/central_layer3_dashboard.webp" alt="Sleek dark-mode enterprise fleet dashboard displaying global site status pins and device telemetry" width="1376" height="768" style="width:100%;height:100%;object-fit:cover;display:block;" loading="lazy" decoding="async" />
+  </div>
+</section>
+
+<!-- ============================================================
+     APPLICATION OPPORTUNITIES
+     ============================================================ -->
+<section class="section" id="application-opportunities">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Application concepts and development opportunities</p>
+      <h2 class="h-2">One platform. Many possibilities.</h2>
+      <p class="lead">The integrated platform is a foundation for developing additional applications in shared physical environments. Living Heritage Engage is presented as available today; the examples below are application areas to explore, not claims that each is a delivered offering.</p>
     </div>
-    <div class="dash-grid reveal">
-      <div class="dash-card">
-        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2 7 4-14 2 7h6"/></svg></span>
-        <h4>Monitor</h4>
-        <p>Discuss what operational status is available, how it is collected and what data is involved.</p>
-      </div>
-      <div class="dash-card">
-        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M10.5 8.3v4.4l3.8-2.2z" fill="currentColor" stroke="none"/></svg></span>
-        <h4>Select content</h4>
-        <p>Ask how application selection and changes are managed for the product version under evaluation.</p>
-      </div>
-      <div class="dash-card">
-        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg></span>
-        <h4>Manage updates</h4>
-        <p>Confirm update options, timing, rollback behavior and customer responsibilities with HoverVerse.</p>
-      </div>
-      <div class="dash-card">
-        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
-        <h4>Manage devices</h4>
-        <p>Review device management, access control, licensing and support requirements during evaluation.</p>
-      </div>
+    <div class="benefit-grid reveal">
+      <div class="benefit"><span class="bt">Healthcare</span><p>Explore touchless experiences for patient-facing and care-team applications.</p></div>
+      <div class="benefit"><span class="bt">Museums and cultural institutions</span><p>Consider additional ways to bring digital collections and interpretation into the gallery.</p></div>
+      <div class="benefit"><span class="bt">Building directories</span><p>Develop shared-space directory experiences for visitors and occupants.</p></div>
+      <div class="benefit"><span class="bt">Wayfinding</span><p>Explore gesture-based navigation and information discovery in physical environments.</p></div>
+      <div class="benefit"><span class="bt">Clinical and cleanroom environments</span><p>Assess potential workflows against site, safety, clinical and regulatory requirements.</p></div>
+    </div>
+    <p class="lead reveal" style="margin-top:30px"><strong>The platform is the foundation. The applications are where customers create value.</strong></p>
+  </div>
+</section>
+
+<!-- ============================================================
+     WHY HOVERVERSE
+     ============================================================ -->
+<section class="section band-paper2" id="why-hoververse">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="eyebrow">Why HoverVerse</p>
+      <h2 class="h-2">Start with the application, not the integration project.</h2>
+      <p class="lead">HoverVerse brings the interaction experience, operating system, hardware and centralized operations together as one platform. Customers and partners can direct their effort toward the experience they want to deliver, with deployment and integration requirements reviewed for each environment.</p>
+    </div>
+    <div class="benefit-grid reveal">
+      <div class="benefit"><span class="bt">Integrated foundation</span><p>Interaction, operating system, hardware and device management are brought together.</p></div>
+      <div class="benefit"><span class="bt">Operational simplicity</span><p>SurfaceWare Central is the centralized management component of the platform.</p></div>
+      <div class="benefit"><span class="bt">Application focus</span><p>Customers and partners can concentrate on their content, workflows and intended outcomes.</p></div>
+      <div class="benefit"><span class="bt">Technical clarity</span><p>Review architecture, deployment, integration, privacy and security questions before an evaluation.</p></div>
+    </div>
+    <div class="cta-actions reveal" style="margin-top:30px">
+      <a href="technology-security.html" class="btn btn--outline">Explore Technology &amp; Security</a>
     </div>
   </div>
 </section>
@@ -386,12 +302,12 @@
 <section class="section cta-band">
   <img class="cta-glyph" src="assets/HV_Glyph_Light.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" />
   <div class="wrap">
-    <p class="eyebrow reveal" style="justify-content:center">See the platform in action</p>
-    <h2 class="h-2 reveal">Bring SurfaceWare and Hover OS to your space.</h2>
-    <p class="lead reveal">See deterministic, contact-free interaction on your own walls, glass and counters. Our solutions team will co-create a pilot built on SurfaceWare™, Hover OS and SurfaceWare Central.</p>
+    <p class="eyebrow reveal" style="justify-content:center">Take the next step</p>
+    <h2 class="h-2 reveal">Choose what you want to make possible.</h2>
+    <p class="lead reveal">Explore Living Heritage Engage or discuss how the integrated platform could support an application in your environment.</p>
     <div class="cta-actions reveal">
-      <a href="mailto:solutions@hoververse.ai" class="btn btn--primary btn--lg">Request a demo <span class="arr">→</span></a>
-      <a href="mailto:solutions@hoververse.ai" class="btn btn--outline btn--lg">Talk to the solutions team</a>
+      <a href="living-heritage.html" class="btn btn--primary btn--lg">Explore Living Heritage Engage <span class="arr">→</span></a>
+      <a href="mailto:solutions@hoververse.ai?subject=HoverVerse%20demonstration" class="btn btn--outline btn--lg">Request a Demonstration</a>
     </div>
   </div>
 </section>
@@ -406,17 +322,17 @@
     <div class="footer-top">
       <div>
         <a class="brand" href="index.html">
-          <img class="logo" src="assets/HV_Logomark_Horizontal_Light.svg" alt="Hoververse" loading="lazy" decoding="async" />
+          <img class="logo" src="assets/HV_Logomark_Horizontal_Light.svg" alt="HoverVerse" loading="lazy" decoding="async" />
         </a>
-        <p class="blurb">Turning ordinary architectural surfaces into contact-free interactive experiences — deterministic, deviceless, and heads-up.</p>
+        <p class="blurb">Turning ordinary architectural surfaces into touchless experiences for shared physical spaces.</p>
       </div>
       <div>
-        <h5>Technology</h5>
-        <ul><li><a href="platform.html#surfaceware">SurfaceWare™</a></li><li><a href="platform.html#hoveros">Hover OS</a></li><li><a href="platform.html#portal">SurfaceWare Central</a></li><li><a href="why-hoververse.html">Why Hoververse</a></li></ul>
+        <h5>Platform</h5>
+        <ul><li><a href="platform.html">Platform Overview</a></li><li><a href="platform.html#surfaceware">SurfaceWare™</a></li><li><a href="platform.html#hoveros">Hover OS</a></li><li><a href="platform.html#portal">SurfaceWare Central</a></li><li><a href="platform.html#deployment-model">Device-as-a-Service</a></li></ul>
       </div>
       <div>
-        <h5>Solutions</h5>
-        <ul><li><a href="hover-health.html">Hover Health · Healthcare</a></li><li><a href="hover-health.html#rehab">Burn Recovery &amp; Rehab</a></li><li><a href="biosafety.html">Biosafety &amp; Cleanrooms</a></li><li><a href="living-heritage.html">Living Heritage</a></li></ul>
+        <h5>Products &amp; Applications</h5>
+        <ul><li><a href="living-heritage.html">Living Heritage Engage</a></li><li><a href="living-heritage.html">Living Heritage</a></li><li><a href="hover-health.html">Hover Health</a></li><li><a href="biosafety.html">Biosafety &amp; Cleanrooms</a></li><li><a href="solutions.html">Building Directories &amp; Wayfinding</a></li></ul>
       </div>
       <div>
         <h5>Resources</h5>
@@ -424,11 +340,11 @@
       </div>
       <div>
         <h5>Company</h5>
-        <ul><li><a href="about.html">About</a></li><li><a href="leadership.html">Leadership</a></li><li><a href="careers.html">Careers</a></li><li><a href="mailto:solutions@hoververse.ai">Contact</a></li></ul>
+        <ul><li><a href="about.html">About</a></li><li></li><li><a href="careers.html">Careers</a></li><li><a href="mailto:solutions@hoververse.ai">Contact</a></li></ul>
       </div>
     </div>
     <div class="footer-bot">
-      <span>© <span id="year">2026</span> Hoververse AI Inc. · A Texas C-Corporation. SurfaceWare™, Hover OS, Living Heritage and Hover Health are trademarks of Hoververse AI Inc. · A Texas C-Corporation.</span>
+      <span>© <span id="year">2026</span> HoverVerse AI Inc. · A Texas C-Corporation. SurfaceWare™, Hover OS, Living Heritage and Hover Health are trademarks of HoverVerse AI Inc. · A Texas C-Corporation.</span>
       <span class="footer-legal"><a href="terms-of-service.html">Terms of Service</a><span class="dot">&middot;</span><a href="privacy-policy.html">Privacy Policy</a></span>
       <span class="distinct disclaimer">Where Surfaces Come Alive.</span>
     </div>

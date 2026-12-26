@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Applications | Hover Health &amp; Living Heritage | HoverVerse</title>
-<meta name="description" content="Explore Hover Health and Living Heritage applications, with building directories and wayfinding as examples for shared physical environments." />
+<title>Building Directories &amp; Wayfinding | HoverVerse</title>
+<meta name="description" content="Explore touchless building directories and wayfinding for hospitals, offices, transportation hubs and shopping destinations, powered by Hover OS and SurfaceWare." />
 <link rel="canonical" href="https://hoververse.ai/solutions.html" />
 <link rel="preconnect" href="https://www.clarity.ms" />
 <link rel="dns-prefetch" href="https://www.clarity.ms" />
@@ -16,14 +16,14 @@
 <meta name="theme-color" content="#12A06A" />
 <link rel="stylesheet" href="styles.css" />
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Hoververse" />
-<meta property="og:title" content="Applications | Hover Health &amp; Living Heritage | HoverVerse" />
-<meta property="og:description" content="Explore Hover Health and Living Heritage applications, with building directories and wayfinding as examples for shared physical environments." />
+<meta property="og:site_name" content="HoverVerse" />
+<meta property="og:title" content="Building Directories &amp; Wayfinding | HoverVerse" />
+<meta property="og:description" content="Explore touchless building directories and wayfinding for hospitals, offices, transportation hubs and shopping destinations, powered by Hover OS and SurfaceWare." />
 <meta property="og:url" content="https://hoververse.ai/solutions.html" />
 <meta property="og:image" content="https://hoververse.ai/assets/HV_Glyph_Dark.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Applications | Hover Health &amp; Living Heritage | HoverVerse" />
-<meta name="twitter:description" content="Explore Hover Health and Living Heritage applications, with building directories and wayfinding as examples for shared physical environments." />
+<meta name="twitter:title" content="Building Directories &amp; Wayfinding | HoverVerse" />
+<meta name="twitter:description" content="Explore touchless building directories and wayfinding for hospitals, offices, transportation hubs and shopping destinations, powered by Hover OS and SurfaceWare." />
 <meta name="twitter:image" content="https://hoververse.ai/assets/HV_Glyph_Dark.png" />
 <!-- Microsoft Clarity -->
 <script type="text/javascript">
@@ -40,61 +40,60 @@
      HEADER — Divi: Global Header (Theme Builder)
      ============================================================ -->
 <header class="site-header">
-  <nav class="nav">
-    <a class="brand" href="index.html" aria-label="Hoververse home">
-      <img class="logo" src="assets/HV_Logomark_Horizontal_Dark.svg" alt="Hoververse"  loading="lazy" decoding="async" />
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="index.html" aria-label="HoverVerse home">
+      <img class="logo" src="assets/HV_Logomark_Horizontal_Dark.svg" alt="HoverVerse" loading="lazy" decoding="async" />
     </a>
-    <div class="nav-links">
+    <div class="nav-links" id="primary-navigation">
       <div class="nav-item has-dropdown">
         <span class="nav-drop-trigger">
           <a href="platform.html">Products</a>
-          <button class="nav-drop-toggle" type="button" aria-label="Toggle Products menu">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-toggle" type="button" aria-label="Toggle Products menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-products"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         </span>
-        <div class="nav-dropdown">
+        <div class="nav-dropdown" id="menu-products">
+          <a href="platform.html">Platform Overview</a>
           <a href="platform.html#surfaceware">SurfaceWare<sup class="tm">&trade;</sup></a>
           <a href="platform.html#hoveros">Hover OS</a>
           <a href="platform.html#portal">SurfaceWare Central</a>
+          <a href="platform.html#deployment-model">Device-as-a-Service</a>
+          <a href="living-heritage.html">Living Heritage Engage</a>
         </div>
       </div>
       <div class="nav-item has-dropdown">
         <span class="nav-drop-trigger">
           <a href="solutions.html">Applications</a>
-          <button class="nav-drop-toggle" type="button" aria-label="Toggle Applications menu">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-toggle" type="button" aria-label="Toggle Applications menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-applications"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         </span>
-        <div class="nav-dropdown">
+        <div class="nav-dropdown" id="menu-applications">
+          <a href="living-heritage.html">Living Heritage</a>
           <a href="hover-health.html">Hover Health</a>
           <a href="biosafety.html">Biosafety &amp; Cleanrooms</a>
-          <a href="living-heritage.html">Living Heritage</a>
-          <a href="solutions.html#application-demos">Building directories &amp; wayfinding</a>
+          <a href="solutions.html">Building Directories &amp; Wayfinding</a>
         </div>
       </div>
       <a href="technology-security.html">Technology &amp; Security</a>
       <div class="nav-item has-dropdown">
         <span class="nav-drop-trigger">
           <a href="about.html">About HoverVerse</a>
-          <button class="nav-drop-toggle" type="button" aria-label="Toggle About HoverVerse menu">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
-          </button>
+          <button class="nav-drop-toggle" type="button" aria-label="Toggle About HoverVerse menu" aria-haspopup="true" aria-expanded="false" aria-controls="menu-about"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
         </span>
-        <div class="nav-dropdown">
-          <a href="about.html">Company overview</a>
+        <div class="nav-dropdown" id="menu-about">
+          <a href="about.html">Company Overview</a>
           <a href="why-hoververse.html">Why HoverVerse</a>
-          <a href="leadership.html">Leadership</a>
+
           <a href="careers.html">Careers</a>
         </div>
       </div>
       <a href="resources.html">Resources</a>
+      <div class="nav-mobile-actions">
+        <a href="https://portal.hoververse.ai/login" class="btn btn--outline">Client login</a>
+        <a href="index.html#demo" class="btn btn--primary">Request a demonstration</a>
+      </div>
     </div>
     <div class="nav-cta">
       <a href="https://portal.hoververse.ai/login" class="btn btn--outline">Client login</a>
       <a href="index.html#demo" class="btn btn--primary">Request a demonstration</a>
-      <button class="nav-toggle" aria-label="Open menu">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
-      </button>
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
     </div>
   </nav>
 </header>
@@ -103,44 +102,64 @@
   <section class="section page-hero">
     <div class="wrap">
       <div class="sec-head reveal" style="max-width:980px">
-        <span class="crumb">HoverVerse / Applications</span>
-        <p class="eyebrow">Applications</p>
-        <h1 class="h-1">Touchless experiences for places people share.</h1>
-        <p class="lead">HoverVerse organizes its application work around two solution families: Hover Health and Living Heritage. Building directories and wayfinding are examples of applications within those environments, not separate solution families.</p>
-        <div class="hero-actions" style="margin-top:30px"><a href="hover-health.html" class="btn btn--primary btn--lg">Explore Hover Health <span class="arr">→</span></a><a href="living-heritage.html" class="btn btn--outline btn--lg">Explore Living Heritage</a></div>
+        <span class="crumb">HoverVerse / Applications / Building Directories &amp; Wayfinding</span>
+        <p class="eyebrow">Building Directories &amp; Wayfinding</p>
+        <h1 class="h-1">Great directions. No touching required.</h1>
+        <p class="lead">Public touchscreens are convenient until you think about who's touched them. In hospitals, medical office buildings, airports, corporate towers and shopping centers, visitors share screens to find directions and services. HoverVerse is developing a new way to explore building directories and digital maps: powered by Hover OS and SurfaceWare<sup class="tm">&trade;</sup>, simple hand gestures let visitors interact with information without touching a shared screen. A fresh, engaging way to welcome guests.</p>
+        <div class="hero-actions" style="margin-top:30px"><a href="#healthcare" class="btn btn--primary btn--lg">Explore healthcare wayfinding <span class="arr">→</span></a><a href="#contact" class="btn btn--outline btn--lg">Discuss a development partnership</a></div>
       </div>
     </div>
   </section>
 
-  <section class="section band-paper2" id="application-families">
+  <section class="section band-paper2" id="visitor-experience">
     <div class="wrap">
-      <div class="sec-head reveal"><p class="eyebrow">Two application families</p><h2 class="h-2">Start with the people and place.</h2><p class="lead">Each family brings together related workflows and visitor experiences. Discuss the intended use and current readiness with HoverVerse.</p></div>
-      <div class="suite-grid">
-        <a class="suite reveal" href="hover-health.html"><div class="body"><span class="kicker">Hover Health</span><h3>Clinical and patient-facing applications</h3><p>Explore clinical workflows, patient-facing applications, burn recovery and rehabilitation, and biosafety and cleanroom environments.</p><span class="more">Explore Hover Health <span class="arr">→</span></span></div></a>
-        <a class="suite reveal d1" href="living-heritage.html"><div class="body"><span class="kicker">Living Heritage</span><h3>Museums, galleries and cultural institutions</h3><p>Explore interactive visitor experiences for cultural places, including digital interpretation and visitor information.</p><span class="more">Explore Living Heritage <span class="arr">→</span></span></div></a>
+      <div class="sec-head reveal"><p class="eyebrow">A better first impression starts with a wave</p><h2 class="h-2">Find what you need. Get where you're going.</h2><p class="lead">Imagine walking into an unfamiliar hospital or office and approaching an interactive directory. Instead of tapping through menus on a shared screen, gesture to explore a department, locate an office, discover nearby services or get directions. The experience is designed to feel intuitive, engaging and refreshingly different.</p></div>
+      <div class="benefit-grid reveal">
+        <div class="benefit"><span class="bt">Find places and services</span><p>Explore departments, offices, tenants, meeting spaces, stores and amenities using simple gestures.</p></div>
+        <div class="benefit"><span class="bt">Explore interactive maps</span><p>Browse building maps and identify destinations without touching the public display.</p></div>
+        <div class="benefit"><span class="bt">Get clear directions</span><p>See information to help you navigate an unfamiliar facility with greater confidence.</p></div>
+        <div class="benefit"><span class="bt">Continue on your phone</span><p>Transfer directions to a smartphone where the facility and deployment support it.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="application-demos">
+  <section class="section" id="healthcare">
     <div class="wrap">
-      <div class="sec-head reveal"><p class="eyebrow">Application examples</p><h2 class="h-2">Information, where visitors need it.</h2><p class="lead">These planned demonstrations illustrate application concepts. Video is not yet available; no example below represents a completed or validated deployment.</p></div>
-      <div class="demo-grid">
-        <article class="demo-card reveal" id="interactive-building-directory">
-          <div class="demo-media" role="img" aria-label="Video coming soon: Interactive Building Directory"><span class="demo-coming-soon">Video coming soon</span></div>
-          <div class="demo-card-body"><h3>Interactive Building Directory</h3><p>Gesture-based interaction with building directories and visitor information.</p></div>
-        </article>
-        <article class="demo-card reveal d1" id="touchless-wayfinding">
-          <div class="demo-media" role="img" aria-label="Video coming soon: Touchless Wayfinding"><span class="demo-coming-soon">Video coming soon</span></div>
-          <div class="demo-card-body"><h3>Touchless Wayfinding</h3><p>Touchless navigation and information retrieval in physical environments.</p></div>
-        </article>
+      <div class="sec-head reveal"><p class="eyebrow">Designed for places where the visitor experience matters</p><h2 class="h-2">Starting with healthcare. Building for everywhere.</h2><p class="lead">Hospitals and medical buildings are our initial priority: complex navigation, unfamiliar surroundings and hygiene awareness can meet visitors who may already be under stress. The same technology may also support other public spaces, with experience and deployment requirements considered for each environment.</p></div>
+      <div class="suite-grid suite-grid--2">
+        <article class="suite reveal" id="healthcare-wayfinding"><div class="body"><span class="kicker">Hospitals &amp; medical buildings</span><h3>Less touching. Less confusion. A more welcoming experience.</h3><p>We are prioritizing development of a dedicated touchless directory and wayfinding solution for hospitals, medical office buildings and healthcare campuses. The goal: make finding your way one of the easiest parts of a hospital visit.</p><p style="margin-top:14px">We are working toward intuitive interaction, practical deployment and the particular needs of healthcare environments.</p></div></article>
+        <article class="suite reveal d1"><div class="body"><span class="kicker">Corporate buildings &amp; public lobbies</span><h3>A memorable first impression.</h3><p>Help guests locate tenants, offices, meeting spaces and amenities through an engaging lobby directory, designed to make the building feel more welcoming and thoughtfully designed.</p></div></article>
+        <article class="suite reveal"><div class="body"><span class="kicker">Airports &amp; transportation hubs</span><h3>Help travelers find their way.</h3><p>Explore terminals, locate gates and services, and understand transportation connections with a touchless interaction option for people on the move, including travelers with their hands full.</p></div></article>
+        <article class="suite reveal d1"><div class="body"><span class="kicker">Shopping centers &amp; retail destinations</span><h3>Make finding a store part of the experience.</h3><p>Discover stores, restaurants, services and promotions through interactive maps and gestures, turning a routine search into an opportunity to explore.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-paper2" id="benefits">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">More than a directory</p><h2 class="h-2">A better guest experience.</h2><p class="lead">Turn an everyday utility into an engaging part of the visit, while offering another way to interact with public information.</p></div>
+      <div class="benefit-grid reveal">
+        <div class="benefit"><span class="bt">More hygienic interaction</span><p>Touchless interaction removes the need for physical contact with a shared display. It complements—not replaces—a facility's cleaning and hygiene practices.</p></div>
+        <div class="benefit"><span class="bt">More engaging</span><p>Gesture-controlled maps and directories can make an everyday interaction feel memorable and invite exploration.</p></div>
+        <div class="benefit"><span class="bt">Designed to feel intuitive</span><p>Clear visual information and simple gestures are intended to help visitors find information without complicated menus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band-dark" id="application-demos">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">An application in development</p><h2 class="h-2">Your guests deserve better than another touchscreen.</h2><p class="lead">Public directories have evolved from printed signs to digital displays, but the basic interaction has changed little. HoverVerse is developing a touchless way to explore information, starting with healthcare and extending the opportunity to commercial properties, transportation facilities, shopping destinations and other public spaces.</p></div>
+      <div class="benefit-grid reveal">
+        <div class="benefit"><span class="bt">Healthcare first</span><p>Prioritize hygiene awareness, complex navigation and the needs of patients and visitors in healthcare environments.</p></div>
+        <div class="benefit"><span class="bt">Built with partners</span><p>Discuss intuitive interaction, integration and practical deployment for your facility and visitor workflows.</p></div>
+        <div class="benefit"><span class="bt">Requirements assessed by site</span><p>Solution capabilities, systems integration and deployment fit depend on the specific environment and application.</p></div>
       </div>
     </div>
   </section>
 
   <section class="section cta-band" id="contact">
     <img class="cta-glyph" src="assets/HV_Glyph_Light.webp" alt="" aria-hidden="true" loading="lazy" decoding="async" />
-    <div class="wrap"><p class="eyebrow reveal" style="justify-content:center">Discuss a solution</p><h2 class="h-2 reveal">Talk through the application and its requirements.</h2><p class="lead reveal">Share the environment, audience and systems involved using the existing HoverVerse contact path.</p><div class="cta-actions reveal"><a href="mailto:solutions@hoververse.ai?subject=Discuss%20an%20application" class="btn btn--primary btn--lg">Discuss a Solution <span class="arr">→</span></a><a href="index.html#demo" class="btn btn--outline btn--lg">All next steps</a></div></div>
+    <div class="wrap"><p class="eyebrow reveal" style="justify-content:center">Development partnerships</p><h2 class="h-2 reveal">Let's explore touchless wayfinding for your facility.</h2><p class="lead reveal">Contact HoverVerse to discuss a demonstration or potential development partnership for your hospital, building or public space.</p><div class="cta-actions reveal"><a href="mailto:solutions@hoververse.ai?subject=Touchless%20Building%20Directories%20and%20Wayfinding" class="btn btn--primary btn--lg">Discuss a Solution <span class="arr">→</span></a><a href="index.html#demo" class="btn btn--outline btn--lg">All next steps</a></div></div>
   </section>
 </main>
 
@@ -152,17 +171,17 @@
     <div class="footer-top">
       <div>
         <a class="brand" href="index.html">
-          <img class="logo" src="assets/HV_Logomark_Horizontal_Light.svg" alt="Hoververse" loading="lazy" decoding="async" />
+          <img class="logo" src="assets/HV_Logomark_Horizontal_Light.svg" alt="HoverVerse" loading="lazy" decoding="async" />
         </a>
         <p class="blurb">Turning ordinary architectural surfaces into contact-free interactive experiences — deterministic, deviceless, and heads-up.</p>
       </div>
       <div>
-        <h5>Technology</h5>
-        <ul><li><a href="platform.html#surfaceware">SurfaceWare™</a></li><li><a href="platform.html#hoveros">Hover OS</a></li><li><a href="platform.html#portal">SurfaceWare Central</a></li><li><a href="index.html#compare">Why Hoververse</a></li></ul>
+        <h5>Platform</h5>
+        <ul><li><a href="platform.html">Platform Overview</a></li><li><a href="platform.html#surfaceware">SurfaceWare™</a></li><li><a href="platform.html#hoveros">Hover OS</a></li><li><a href="platform.html#portal">SurfaceWare Central</a></li><li><a href="platform.html#deployment-model">Device-as-a-Service</a></li></ul>
       </div>
       <div>
-        <h5>Solutions</h5>
-        <ul><li><a href="hover-health.html">Hover Health · Healthcare</a></li><li><a href="hover-health.html#rehab">Burn Recovery &amp; Rehab</a></li><li><a href="biosafety.html">Biosafety &amp; Cleanrooms</a></li><li><a href="living-heritage.html">Living Heritage</a></li></ul>
+        <h5>Products &amp; Applications</h5>
+        <ul><li><a href="living-heritage.html">Living Heritage Engage</a></li><li><a href="living-heritage.html">Living Heritage</a></li><li><a href="hover-health.html">Hover Health</a></li><li><a href="biosafety.html">Biosafety &amp; Cleanrooms</a></li><li><a href="solutions.html">Building Directories &amp; Wayfinding</a></li></ul>
       </div>
       <div>
         <h5>Resources</h5>
@@ -170,11 +189,11 @@
       </div>
       <div>
         <h5>Company</h5>
-        <ul><li><a href="about.html">About</a></li><li><a href="leadership.html">Leadership</a></li><li><a href="careers.html">Careers</a></li><li><a href="mailto:solutions@hoververse.ai">Contact</a></li></ul>
+        <ul><li><a href="about.html">About</a></li><li></li><li><a href="careers.html">Careers</a></li><li><a href="mailto:solutions@hoververse.ai">Contact</a></li></ul>
       </div>
     </div>
     <div class="footer-bot">
-      <span>© <span id="year">2026</span> Hoververse AI Inc. · A Texas C-Corporation. SurfaceWare™, Hover OS, Living Heritage and Hover Health are trademarks of Hoververse AI Inc. · A Texas C-Corporation.</span>
+      <span>© <span id="year">2026</span> HoverVerse AI Inc. · A Texas C-Corporation. SurfaceWare™, Hover OS, Living Heritage and Hover Health are trademarks of HoverVerse AI Inc. · A Texas C-Corporation.</span>
       <span class="footer-legal"><a href="terms-of-service.html">Terms of Service</a><span class="dot">&middot;</span><a href="privacy-policy.html">Privacy Policy</a></span>
       <span class="distinct disclaimer">Not affiliated with Hoyoverse.</span>
     </div>
