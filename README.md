@@ -1,43 +1,57 @@
 # HoverVerse Website
 
-Marketing + investor site for HoverVerse (Hover Touch Technologies Inc. dba HoverVerse AI).
-Self-contained static site — no build step.
+Static marketing-site prototype for HoverVerse. The refresh preserves the
+existing HTML, CSS and vanilla JavaScript architecture; there is no build step.
 
-## Open it
-Open `index.html` in a browser, or deploy the folder to any static/WordPress host.
+## Open locally
+
+Open `index.html` in a browser. This repository change does not deploy the site
+or modify hosting, production routing or third-party service configuration.
 
 ## Pages
-- `index.html` ................. Homepage (outcomes-first: hero → Aim/Hold/Commit →
-                                 Missing Half → Solutions → Benefits → Platform).
-- `solutions.html` ............. Solutions overview + verticals (Living Heritage,
-                                 Hover SR retail, Biosafety & cleanrooms, rehab)
-                                 with the vertical-integration mapping matrix.
-- `hover-health.html` .......... Dedicated Hover Health page (touchless clinical
-                                 workflow infrastructure; healthcare beachhead).
-- `investors.html` ............ Public investor teaser.
-- `investors-confidential.html`  Password-gated confidential materials
-                                 (AES-encrypted; payload in the .js below).
-- `investors-confidential-payload.js` — encrypted confidential content blob.
-- `why-hoververse.html` ....... Physical AI differentiation + heads-up comparison.
-- `about.html` ................ Company narrative, who we serve, values, partners.
-- `leadership.html` ........... Exec team, board of directors, strategic advisory board.
-- `careers.html` .............. Hiring page (role list is ILLUSTRATIVE — replace
-                                 with live openings before launch).
 
-## Shared
-- `styles.css` ................ All styles + design tokens (`:root` variables).
-- `app.js` ................... Interactions: hero video, scroll reveals, mobile
-                               nav, Divi structure overlay (enable with `?divi=1`).
-- `tweaks-app.jsx` / `tweaks-panel.jsx` — homepage Tweaks panel.
-- `assets/` .................. Logos, wordmarks, glyphs, hero video.
-- `HoverVerse Brand Guide.md` . Colors, type, logo usage, vocabulary + messaging.
+- `index.html` — homepage: customer applications, problems, customer goals,
+  demonstration links, product overview, company differentiation and next steps.
+- `solutions.html` — Applications overview for Hover Health and Living Heritage,
+  including directory and wayfinding demonstration placeholders.
+- `hover-health.html` — Hover Health workflows, patient-facing applications,
+  rehabilitation and controlled-environment material, plus two video placeholders.
+- `biosafety.html` — existing biosafety and cleanroom application material.
+- `living-heritage.html` — Living Heritage page and its existing URL, including
+  the Engage demonstration placeholder.
+- `platform.html` — SurfaceWare™, Hover OS and SurfaceWare Central, with distinct
+  product/platform roles and existing technical material.
+- `technology-security.html` — architecture, deployment, integration, privacy,
+  security, operations and technical-evaluation topics.
+- `about.html`, `why-hoververse.html`, `leadership.html` — company, differentiation
+  and leadership material.
+- `resources.html` — research and white papers.
+- `careers.html`, `privacy-policy.html`, `terms-of-service.html` — existing
+  careers and legal pages.
+- `hover-sr.html` — legacy page retained at its URL for owner review; excluded
+  from the primary navigation and sitemap and marked `noindex`.
 
-## Notes
-- Analytics: Microsoft Clarity is embedded in each page `<head>`.
-- Confidential investor page password: managed via encryption — ask the
-  maintainer to rotate (requires re-encrypting the payload).
-- Trademarks: SurfaceWare™ (U.S. registration pending), Hover OS, Living
-  Heritage™, Hover SR™, Hover Health™ — Hover Touch Technologies Inc. dba HoverVerse AI.
-- Placeholders remain for photography (`.ph-photo` / `.sol-visual` blocks) —
-  drop real images into `assets/` and swap them in.
-- To rebuild in Divi: follow the on-screen Section/Row/Module labels.
+The content inventory and URL notes are in
+[`docs/website-refresh-rev2-content-map.md`](docs/website-refresh-rev2-content-map.md).
+It also explains how to add approved demonstration videos, posters and captions.
+
+## Shared implementation
+
+- `styles.css` — shared styles, design tokens, responsive layouts and components.
+- `app.js` — existing interactions, including the hero, scroll reveals, mobile
+  navigation and Divi structure overlay (`?divi=1`).
+- `assets/` — logos, approved imagery, existing media and white papers.
+- `HoverVerse Brand Guide.md` — existing brand and design reference.
+
+The existing marketing pages use Microsoft Clarity. The new
+`technology-security.html` page does not load an external analytics script.
+No new font service, framework or dependency is introduced.
+The separate `wix-assets/wix-home-embed.html` remains unchanged; synchronize it
+only through a separately approved workflow.
+
+## Editorial review
+
+Technical, security, privacy, integration, clinical, regulatory, performance,
+leadership, partner and company claims identified for review are listed in the
+content map. Confirm current application readiness and hiring status before
+launch. This prototype does not modify production or deployment configuration.
