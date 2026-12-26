@@ -3,8 +3,12 @@
   "version": "2.0.0",
   "description": "Hoververse Web Platform — Self-contained static marketing site",
   "scripts": {
+    "build": "node scripts/build-static.mjs",
     "start": "npx serve .",
     "serve": "npx serve ."
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
   },
   "keywords": [
     "hoververse",

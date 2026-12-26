@@ -12,4 +12,7 @@ Claude outputs/
 *.tmp
 wix-repo/
 website-edit-studio/
+/dist/
+/node_modules/
+/.wrangler/
 

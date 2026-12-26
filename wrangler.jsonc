@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hoververse-prototype",
+  "account_id": "12ce912d730a5ca62e30fdb6b8ca0b57",
+  "compatibility_date": "2026-12-26",
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash"
+  }
+}
