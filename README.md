@@ -1,10 +1,12 @@
 # HoverVerse Website
 
 Marketing + investor site for HoverVerse (Hover Touch Technologies Inc. dba HoverVerse AI).
-Self-contained static site — no build step.
+The source pages are static; `npm run build:static` prepares a test-only Workers Static
+Assets build in `dist/`.
 
 ## Open it
-Open `index.html` in a browser, or deploy the folder to any static/WordPress host.
+Open `index.html` in a browser. For the Cloudflare test deployment, build and use
+only `dist/`; do not deploy the repository root.
 
 ## Pages
 - `index.html` ................. Homepage (outcomes-first: hero → Aim/Hold/Commit →
@@ -41,3 +43,7 @@ Open `index.html` in a browser, or deploy the folder to any static/WordPress hos
 - Placeholders remain for photography (`.ph-photo` / `.sol-visual` blocks) —
   drop real images into `assets/` and swap them in.
 - To rebuild in Divi: follow the on-screen Section/Row/Module labels.
+- The test build is noindex, excludes the unavailable investor page, and withholds the
+  market-evolution thesis PDF pending public-distribution approval.
+- See [docs/cloudflare-workers.md](docs/cloudflare-workers.md) for guarded Workers Builds
+  setup and rollback instructions. Do not configure production-domain routes.

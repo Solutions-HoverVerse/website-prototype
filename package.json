@@ -3,6 +3,9 @@
   "version": "2.0.0",
   "description": "Hoververse Web Platform — Self-contained static marketing site",
   "scripts": {
+    "build:static": "node scripts/build-static.mjs",
+    "dev:static": "wrangler dev --config wrangler.jsonc",
+    "deploy:static": "npm run build:static && wrangler deploy --config wrangler.jsonc",
     "start": "npx serve .",
     "serve": "npx serve ."
   },
@@ -12,5 +15,8 @@
     "surfaceware"
   ],
   "author": "Hoververse",
-  "license": "UNLICENSED"
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
 }
