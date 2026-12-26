@@ -13,3 +13,8 @@ Claude outputs/
 wix-repo/
 website-edit-studio/
 
+# Cloudflare Workers build outputs
+node_modules/
+dist/
+.wrangler/
+
