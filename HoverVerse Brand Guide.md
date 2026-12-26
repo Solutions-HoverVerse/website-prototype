@@ -22,21 +22,20 @@ Hard constraints carried through the whole system:
 ### Product hierarchy (three layers)
 | Layer | Name | Role |
 |-------|------|------|
-| 01 | **SurfaceWare™** | Computer Vision Engine — the UI layer that differentiates Hover OS from GUI-based operating systems |
-| 02 | **Hover OS** | Lightweight edge operating system — runs across standard hardware, ARM and x86 alike |
-| 03 | **SurfaceWare Central** | Zero-trust enterprise fleet-management portal |
+| 01 | **SurfaceWare™** | Touchless spatial interaction technology |
+| 02 | **Hover OS** | Software platform enabling and managing interactive experiences |
+| 03 | **SurfaceWare Central** | Associated client portal and management environment |
 
-### Solution lines
-- **Living Heritage™** — museums & public venues (modules: Engage · Guide · Extend)
-- **Hover SR™** — Sentient Retail (analytics + touchless interactive commerce)
-- **Hover Health™** — clinical touchless workstations
-- **Biosafety & Cleanrooms** — sterile controlled environments (no ™ / sub-brand yet)
-- **Burn Recovery & Physical Therapy** — rehabilitation (no ™ / sub-brand yet)
+### Solution families
+- **Hover Health™** — clinical workflows, patient-facing interactive applications,
+  burn recovery and rehabilitation experiences, and biosafety and cleanroom applications.
+- **Living Heritage™** — touchless visitor experiences for museums, galleries, and
+  cultural institutions.
 
 ### Trademark usage
-- ™ on first/prominent use of: SurfaceWare™, Living Heritage™, Hover SR™, Hover Health™.
+- ™ on first/prominent use of: SurfaceWare™, Living Heritage™, Hover Health™.
 - "Hover OS" and "SurfaceWare Central" carry **no** ™ mark.
-- Footer trademark line: "SurfaceWare™, Hover OS, Living Heritage™, Hover SR™ and Hover Health™ are trademarks of HoverVerse."
+- Footer trademark line: "SurfaceWare™, Hover OS, Living Heritage™ and Hover Health™ are trademarks of HoverVerse."
 
 ### Logo & name-mark assets (in `assets/`)
 | File | Use |
@@ -158,7 +157,7 @@ Motion: reveal-on-scroll (opacity + 24px translateY, `--ease`), hover lifts of
   text tokens). Alternate light/dark for rhythm — **max 1–2 dark bands per page.**
 - **Cards:** `.suite` (image + blurb, used for solution cards), `.hygiene-card`
   (icon + text row; can be an `<a>`), `.layer` (product-stack row), `.metric`
-  strip, `.compare` table, `.matrix` (vertical-integration mapping table).
+  strip, `.compare` table, `.matrix` (solution-family comparison table).
 - **Eyebrow:** mono uppercase green kicker with a short leading rule.
 - **Icons:** inline SVG, 1.6–1.8 stroke, `currentColor`. No emoji.
 - **Section header:** `.sec-head` (+`.center`) = eyebrow → h2 → lead.
@@ -197,36 +196,12 @@ This is authoritative and supersedes the pitch deck's "aim, hover, commit, sweep
 - One-line de-anchor: "Users aim, hold and commit in open air; SurfaceWare converts
   those spatial intents into standard interface events."
 
-### Product / IP lexicon (from the investor deck)
-- **SurfaceWare Analysis Pipeline** — patented deep-tech core (SSV, Kalman, Homography).
-- **Refractor** — auto-translates flat 2D app layouts into 3D gesture-optimized formats, no rebuild.
-- **Hybrid VLA** — deterministic hand tracking (~90 FPS) + heavier VLA scene/object model (<10 FPS).
-- **Hover SR / Sentient Retail** — physical surfaces become the interface + analytics.
-- **Clinical Gesture Companion** — ambient voice scribe paired with gesture confirmation.
-- **WOW** — Workstation on Wheels (healthcare beachhead surface).
-- Hardware: **RealSense depth camera** (never "Intel RealSense" — now independent; never "optical array").
-
-### Hover Health messaging discipline (from the Web Copy Guide)
-Lead with **workflow infrastructure**, not hardware or infection control. Signature frame:
-*ambient AI solved documentation; Hover Health solves the physical-interaction half.*
-Infection/contamination stays a **supporting** benefit, not the headline.
-
-| Use more of | Use less of (demote to backend) |
-|-------------|--------------------------------|
-| Clinical workflow modernization | spatiotemporal tokens |
-| Reduced friction / administrative drag | kinetic inference |
-| Touchless clinical infrastructure | mobile fomite |
-| Physical interaction layer | skeletal telemetry (as a lead) |
-| "Capturing the invisible middle" | pathogen vector (as the lead) |
-| Retrofit / low-disruption overlay | deterministic depth vision (as a lead) |
-| Compliance-conscious deployments | "HIPAA-compliant" (unless validated) |
-
-**HIPAA rule:** never claim "HIPAA-compliant / certified / guaranteed." Mandated phrasing:
-"Designed for compliance-conscious healthcare deployments," "Privacy-first architecture
-for the clinical workspace," "Built for controlled clinical environments and governance frameworks."
-**EHR:** position as a low-disruption overlay on Epic (Hyperdrive/Haiku), Oracle Health/Cerner
-(PowerChart) and MEDITECH — no rip-and-replace. **Beachhead weighting:** Healthcare 70% ·
-Controlled environments 20% · Public spaces 10%.
+### Hover Health applications
+Present these as applications within Hover Health, not separate solution families:
+clinical workflow and information interfaces; patient-facing interactive applications;
+interactive rehabilitation experiences; and touchless interaction for biosafety and
+cleanroom environments. Avoid claims about clinical outcomes, regulatory certifications,
+or validated deployments unless supporting source material is available.
 
 ---
 
@@ -234,8 +209,9 @@ Controlled environments 20% · Public spaces 10%.
 
 ```
 index.html          Homepage
-solutions.html      Solutions (Living Heritage, Hover SR, Hover Health,
-                    Biosafety & Cleanrooms, Burn Recovery & Rehab)
+solutions.html      Solutions (Hover Health and Living Heritage)
+hover-health.html   Hover Health applications
+living-heritage.html Living Heritage for museums, galleries, and cultural institutions
 styles.css          All tokens + component styles
 app.js              Interactions (hero video, reveals, nav, Divi overlay)
 tweaks-app.jsx      Tweaks panel contents
